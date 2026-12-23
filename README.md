@@ -7,6 +7,8 @@ no accounts; you enter your own server details or M3U link on the TV.
 Download the latest `NovaV2IPTV_Samsung_Tizen.wgt` from [Releases](../../releases/latest), then
 install it with Apps2Samsung or Tizen Studio.
 
+Installed and used on a Samsung TV.
+
 Closed source. The app is published here by its author.
 
 ---
